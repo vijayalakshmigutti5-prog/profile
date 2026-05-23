@@ -1,0 +1,84 @@
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height: 100vh;
+    background-color:lightpink;
+}
+.wrapper{
+    width: 1100px;
+    display: flex;
+    justify-content: space-around;
+}
+.single-team{
+    position: relative;
+    cursor: pointer;
+}
+.box{
+    width: 350px;
+    height: 220px;
+    transition: 0.6s;
+}
+.img1{
+    background:url(./WhatsApp\ Image\ 2026-05-23\ at\ 5.36.24\ PM.jpeg);
+}
+.img2{
+    background:url(./WhatsApp\ Image\ 2026-05-23\ at\ 5.36.55\ PM.jpeg) ;
+}
+.img3{
+    background: url(./WhatsApp\ Image\ 2026-05-23\ at\ 5.37.08\ PM.jpeg);
+}
+.img1,.img2,.img3{
+    background-size:cover;
+    background-position: center center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+    transform: translateY(110px);
+}
+.single-team:hover .img1{
+    transform: translateY(0);
+}
+.single-team:hover .img2{
+    transform: translateY(0);
+}
+.single-team:hover .img3{
+    transform: translateY(0);
+}
+.img-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 10px 0px rgba(149, 64, 64, 0.6);
+    position: relative;
+    transform: translateY(-110px);
+    background-color: beige;
+}
+.single-team:hover .img-text{
+    transform: translateY(0px);
+}
+.text-area h2{
+    margin:0px;
+    color:purple;
+    font-family: serif;
+    font-weight: bold;
+}
+.text-area h3{
+    font-family:Algerian;
+    margin: 10px 0px;
+}
+.text-area p{
+    margin: 0px;
+    font-family:lucida;
+    text-align: justify;
+    color:brown;
+}
+.text-area p i{
+    margin-right: 10px;
+    margin-top:15px;
+}
